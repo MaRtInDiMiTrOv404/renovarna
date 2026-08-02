@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="FISK ENTERPRISE - Вашият партньор в строителството. Цялостно строителство, довършителни работи, управление на проекти. Тел: +359 884 757 685">
+    <meta name="keywords" content="строителство, ремонт, хидроизолация, покриви, фасади, ВиК, ел. услуги, FISK ENTERPRISE">
+    <meta name="author" content="FISK ENTERPRISE">
+    <meta property="og:title" content="FISK ENTERPRISE - Вашият партньор в строителството">
+    <meta property="og:description" content="Цялостно строителство, довършителни работи и управление на проекти. Млад и амбициозен екип от високо квалифициран персонал.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/projects/hero-01.jpg">
+    <title>FISK ENTERPRISE | Вашият партньор в строителството</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="icon" type="image/png" href="assets/images/fisk-logo-light.png">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="topbar">
+        <div class="container topbar__inner">
+            <div class="topbar__info">
+                <a href="tel:+359884757685" class="topbar__item">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    <span>+359 884 757 685</span>
+                </a>
+                <a href="mailto:mladenov@fiskenterprise.eu" class="topbar__item">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    <span>mladenov@fiskenterprise.eu</span>
+                </a>
+                <a href="https://www.fiskenterprise.eu" class="topbar__item topbar__item--muted">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+                    <span>www.fiskenterprise.eu</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#hero" class="logo">
+                <img src="assets/images/fisk-logo-light.png" alt="FISK ENTERPRISE" class="logo__img">
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Главна навигация">
+                <a href="#hero" class="nav__link is-active">Начало</a>
+                <a href="#about" class="nav__link">За нас</a>
+                <a href="#services" class="nav__link">Услуги</a>
+                <a href="#projects" class="nav__link">Проекти</a>
+                <a href="#contact" class="nav__link">Контакти</a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="#contact" class="btn btn--primary header__cta">
+                    <span>Безплатна оферта</span>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5l7 7-7 7v-4H3v-6h11V5z"/></svg>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Отвори меню" aria-expanded="false" aria-controls="mobileMenu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile menu backdrop -->
+    <div class="mobile-menu__backdrop" id="mobileMenuBackdrop"></div>
+
+    <!-- Mobile menu -->
+    <aside class="mobile-menu" id="mobileMenu" aria-hidden="true" aria-label="Мобилно меню">
+        <div class="mobile-menu__header">
+            <img src="assets/images/fisk-logo-light.png" alt="FISK ENTERPRISE" class="mobile-menu__logo">
+            <button class="mobile-menu__close" id="mobileMenuClose" aria-label="Затвори меню">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+            </button>
+        </div>
+        <nav class="mobile-menu__nav" aria-label="Мобилна навигация">
+            <a href="#hero" class="mobile-menu__link">Начало</a>
+            <a href="#about" class="mobile-menu__link">За нас</a>
+            <a href="#services" class="mobile-menu__link">Услуги</a>
+            <a href="#projects" class="mobile-menu__link">Проекти</a>
+            <a href="#contact" class="mobile-menu__link">Контакти</a>
+        </nav>
+        <div class="mobile-menu__footer">
+            <a href="tel:+359884757685" class="mobile-menu__phone">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                <span>+359 884 757 685</span>
+            </a>
+            <a href="#contact" class="btn btn--primary btn--block mobile-menu__cta">
+                <span>Безплатна оферта</span>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5l7 7-7 7v-4H3v-6h11V5z"/></svg>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <img src="assets/images/projects/hero-01.jpg" alt="Строителен обект FISK ENTERPRISE" class="hero__bg-img">
+            <div class="hero__bg-overlay"></div>
+        </div>
+        <div class="container hero__content">
+            <div class="hero__badge">
+                <span class="hero__badge-pulse"></span>
+                <span>Вашият партньор в строителството</span>
+            </div>
+            <h1 class="hero__title">
+                Строим <span class="hero__title-accent">доверие</span>,<br>
+                реализираме <span class="hero__title-outline">проекти</span>
+            </h1>
+            <p class="hero__subtitle">
+                Цялостно строителство, довършителни работи и управление на проекти. 
+                Млад и амбициозен екип от високо квалифициран персонал, готов да поеме вашия проект от идея до реализация.
+            </p>
+            <div class="hero__actions">
+                <a href="#contact" class="btn btn--primary btn--large">
+                    <span>Заявете оферта</span>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5l7 7-7 7v-4H3v-6h11V5z"/></svg>
+                </a>
+                <a href="#projects" class="btn btn--ghost-light btn--large">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    <span>Вижте проекти</span>
+                </a>
+            </div>
+            <div class="hero__stats">
+                <div class="hero__stat">
+                    <div class="hero__stat-value"><span class="hero__stat-number" data-count="120">0</span><span class="hero__stat-suffix">+</span></div>
+                    <div class="hero__stat-label">Завършени проекта</div>
+                </div>
+                <div class="hero__stat">
+                    <div class="hero__stat-value"><span class="hero__stat-number" data-count="12">0</span></div>
+                    <div class="hero__stat-label">Години опит</div>
+                </div>
+                <div class="hero__stat">
+                    <div class="hero__stat-value"><span class="hero__stat-number" data-count="98">0</span><span class="hero__stat-suffix">%</span></div>
+                    <div class="hero__stat-label">Доволни клиенти</div>
+                </div>
+                <div class="hero__stat">
+                    <div class="hero__stat-value"><span class="hero__stat-number" data-count="24">0</span><span class="hero__stat-suffix">/7</span></div>
+                    <div class="hero__stat-label">Поддръжка</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about__wrap">
+                <div class="about__images">
+                    <img src="assets/images/projects/construction-01.jpg" alt="Строителна площадка FISK ENTERPRISE" class="about__img about__img--main">
+                    <img src="assets/images/projects/facade-01.jpg" alt="Завършена фасада FISK ENTERPRISE" class="about__img about__img--small">
+                </div>
+                <div class="about__content">
+                    <span class="section-head__tag">За нас</span>
+                    <h2 class="section-head__title">Разбираме, че всеки проект е различен</h2>
+                    <p class="about__text">
+                        Фирмата предлага цялостно строителство на обекти, довършителни работи на отделни етапи 
+                        в строителния процес, както и цялостно управление на строителните проекти. Изпълняваме 
+                        обществени, жилищни и промишлени сгради, реконструкция и модернизация.
+                    </p>
+                    <p class="about__text">
+                        За изпълнението на всички заложени цели се грижи млад и амбициозен екип от високо 
+                        квалифициран персонал, затова с нас се работи лесно. Това, което ни прави различни, 
+                        е, че винаги ще сме на разположение, винаги ще слушаме и винаги ще имаме точния 
+                        човек за вашия проект.
+                    </p>
+                    <div class="about__features">
+                        <div class="about__feature">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>Безопасна и чиста работна среда</span>
+                        </div>
+                        <div class="about__feature">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>Спокойна атмосфера по време на работа</span>
+                        </div>
+                        <div class="about__feature">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>Точен човек за всеки проект</span>
+                        </div>
+                        <div class="about__feature">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>Високо квалифициран персонал</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-head section-head--center">
+                <span class="section-head__tag">Какво правим</span>
+                <h2 class="section-head__title">Пълна гама строителни услуги</h2>
+                <p class="section-head__desc">
+                    Предлагаме широка гама от услуги за всяка фаза от строителния процес – от избора на 
+                    терен и изпълнители до финалното предаване на обекта.
+                </p>
+            </div>
+
+            <div class="services__grid">
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 32 L32 8 L60 32"/>
+                            <path d="M10 32 L10 56 L54 56 L54 32"/>
+                            <path d="M24 56 L24 38 L40 38 L40 56"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Ремонт и хидроизолация на покриви</h3>
+                    <p class="service-card__desc">
+                        Професионален ремонт и хидроизолация на всички видове покриви – плоски, скатни, 
+                        метални, битумни. Гарантирана защита от течове и влага с качествени материали.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="8" y="6" width="48" height="52"/>
+                            <line x1="20" y1="6" x2="20" y2="58"/>
+                            <line x1="44" y1="6" x2="44" y2="58"/>
+                            <line x1="8" y1="20" x2="56" y2="20"/>
+                            <line x1="8" y1="32" x2="56" y2="32"/>
+                            <line x1="8" y1="44" x2="56" y2="44"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Монтаж на настилки и стенни облицовки</h3>
+                    <p class="service-card__desc">
+                        Монтаж на керамични плочки, гранитогрес, каменни облицовки, ламинат, паркет 
+                        и всички видови подови и стенни настилки за интериор и екстериор.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M32 4 L32 32"/>
+                            <circle cx="32" cy="42" r="12"/>
+                            <path d="M22 14 L32 8 L42 14"/>
+                            <path d="M20 50 L20 60 L44 60 L44 50"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Монтаж на осветителни тела</h3>
+                    <p class="service-card__desc">
+                        Професионален монтаж на всички видове осветителни тела – вътрешни, външни, 
+                        вградени, декоративни. Пълна електрическа инстлация с гарантирана безопасност.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M52 8 L56 12 L24 44 L18 46 L20 40 L52 8 Z"/>
+                            <path d="M44 16 L48 20"/>
+                            <path d="M8 56 L8 50 L14 50 L14 56 Z"/>
+                            <line x1="8" y1="56" x2="56" y2="56"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Къртене и изнасяне на отпадъци</h3>
+                    <p class="service-card__desc">
+                        Пълно къртене на стари инсталации и конструкции, изнасяне и изхвърляне на 
+                        строителни отпадъци. Бързо, чисто и ефективно с цялостна логистика.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M44 4 L60 20 L52 28 L36 12 Z"/>
+                            <path d="M36 12 L8 40 L4 60 L24 56 L52 28"/>
+                            <path d="M8 40 L24 56"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Ел. услуги</h3>
+                    <p class="service-card__desc">
+                        Цялостни електрически услуги – нови инсталации, ремонти, обявления, 
+                        реконструкции на ел. табла, осветление и захранване. Сертифицирани електротехници.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M32 4 C32 4 14 22 14 36 C14 47 22 56 32 56 C42 56 50 47 50 36 C50 22 32 4 32 4 Z"/>
+                            <path d="M22 36 C22 41 26 45 30 45" stroke-dasharray="2 3"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">ВиК услуги</h3>
+                    <p class="service-card__desc">
+                        ВиК инсталации от тип "водопровод и канализация" – монтаж, ремонт, замяна. 
+                        Тръби, фитинги, санитарна техника, бойлери, помпи и помпени станции.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="8" y="20" width="48" height="32"/>
+                            <path d="M8 20 L16 12 L48 12 L56 20"/>
+                            <line x1="20" y1="32" x2="44" y2="32"/>
+                            <line x1="20" y1="40" x2="44" y2="40"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Шпакловка, шлайфане и боядисване</h3>
+                    <p class="service-card__desc">
+                        Пълна подготовка на стени и тавани – шпакловка, шлайфане, грундиране 
+                        и боядисване с висококачествени материали за перфектен финален вид.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="10" y="30" width="44" height="28"/>
+                            <path d="M10 30 L18 14 L46 14 L54 30"/>
+                            <line x1="20" y1="44" x2="44" y2="44"/>
+                            <line x1="32" y1="38" x2="32" y2="50"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Саниране</h3>
+                    <p class="service-card__desc">
+                        Саниране на стари сгради – външна топлоизолация, укрепване на конструкциите, 
+                        обновяване на фасади. Възстановяване на енергоефективността и външния вид.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M8 56 L8 12 L56 12 L56 56"/>
+                            <rect x="20" y="24" width="14" height="14"/>
+                            <rect x="38" y="24" width="12" height="22"/>
+                            <rect x="20" y="44" width="30" height="8"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Ремонт на общи части</h3>
+                    <p class="service-card__desc">
+                        Ремонт на общи части в жилищни и търговски сгради – стълбища, коридори, 
+                        входове. Обновяване на настилки, осветление, боядисване и декорация.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M32 56 L32 24"/>
+                            <path d="M32 24 C24 18 18 18 14 24 C10 30 14 40 22 40"/>
+                            <path d="M32 24 C40 18 46 18 50 24 C54 30 50 40 42 40"/>
+                            <path d="M22 56 L42 56"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Озеленяване</h3>
+                    <p class="service-card__desc">
+                        Пълно озеленяване на дворове и градини – дизайн, засаждане, напояване, 
+                        тротоарки,灯inening. Създаване на красиви и функционални външни пространства.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M8 56 L8 24 L32 8 L56 24 L56 56"/>
+                            <line x1="8" y1="40" x2="56" y2="40"/>
+                            <line x1="20" y1="32" x2="44" y2="32"/>
+                            <line x1="20" y1="48" x2="44" y2="48"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Вертикална планировка</h3>
+                    <p class="service-card__desc">
+                        Вертикална планировка на терени – изкопи, насипи, изглаждане, подготовка 
+                        за строеж. Осигуряване на правилно отводняване и стабилност.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="36" width="56" height="20"/>
+                            <path d="M8 36 L8 20 L56 20 L56 36"/>
+                            <line x1="20" y1="20" x2="20" y2="36"/>
+                            <line x1="32" y1="20" x2="32" y2="36"/>
+                            <line x1="44" y1="20" x2="44" y2="36"/>
+                            <path d="M8 36 L4 36 L4 56 L8 56"/>
+                            <path d="M56 36 L60 36 L60 56 L56 56"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Облагородяване на предблокови пространства</h3>
+                    <p class="service-card__desc">
+                        Облагородяване на предблокови пространства – пътеки, озеленяване, осветление, 
+                        пейки, детски кът. Създаване на уютна и функционална среда за обитателите.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Services Highlight -->
+    <section class="main-services">
+        <div class="container">
+            <div class="section-head section-head--center">
+                <span class="section-head__tag">Основни направления</span>
+                <h2 class="section-head__title">Трите стълба на нашата експертиза</h2>
+            </div>
+            <div class="main-services__grid">
+                <article class="main-service">
+                    <div class="main-service__number">01</div>
+                    <h3 class="main-service__title">Управление на проекти</h3>
+                    <p class="main-service__text">
+                        Управлението на проектите в строителството изисква широк набор от познания, 
+                        както в правната и нормативна уредба така и технологичното изпълнение на обектите. 
+                        Нашите услуги по управление на проектите ви гарантират качествено изпълнение, 
+                        спазване на предварително заложения линеен график, регулиране на бюджетната 
+                        рамка и бързата реализация на пазара на имоти.
+                    </p>
+                </article>
+                <article class="main-service">
+                    <div class="main-service__number">02</div>
+                    <h3 class="main-service__title">Строителство</h3>
+                    <p class="main-service__text">
+                        Строителна компания FISK ENTERPRISE извършва цялостно строителство на жилищни 
+                        сгради "до ключ", ремонтни дейности и преустройства. Правилния подбор на екип 
+                        гарантира бързата и качествената реализация на проекта – от първата копка 
+                        до финалното предаване на готовия обект.
+                    </p>
+                </article>
+                <article class="main-service">
+                    <div class="main-service__number">03</div>
+                    <h3 class="main-service__title">Консултантска дейност</h3>
+                    <p class="main-service__text">
+                        Предлагаме широка гама от консултантски услуги на всяка една фаза от 
+                        строителния процес – от избора на терен и изпълнители, през най-подходящите 
+                        за вашия проект материали до нормативните изисквания за строеж. Помагаме ви 
+                        да вземете правилните решения още от началото.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Gallery -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-head section-head--between">
+                <div>
+                    <span class="section-head__tag">Нашите проекти</span>
+                    <h2 class="section-head__title">Реални обекти, реални резултати</h2>
+                </div>
+                <div class="projects__filters">
+                    <button class="filter-btn is-active" data-filter="all">Всички</button>
+                    <button class="filter-btn" data-filter="facade">Фасади</button>
+                    <button class="filter-btn" data-filter="interior">Интериор</button>
+                    <button class="filter-btn" data-filter="bathroom">Бани</button>
+                    <button class="filter-btn" data-filter="construction">Строителство</button>
+                    <button class="filter-btn" data-filter="outdoor">Озеленяване</button>
+                </div>
+            </div>
+            <div class="projects__grid" id="projectsGrid"></div>
+        </div>
+    </section>
+
+    <!-- CTA Strip -->
+    <section class="cta-strip">
+        <div class="container">
+            <div class="cta-strip__inner">
+                <div class="cta-strip__text">
+                    <h2>Имате проект наум?</h2>
+                    <p>Свържете се с нас за безплатна консултация и оферта.</p>
+                </div>
+                <a href="tel:+359884757685" class="btn btn--white btn--large">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    <span>+359 884 757 685</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact__wrap">
+                <div class="contact__info">
+                    <span class="section-head__tag">Свържете се с нас</span>
+                    <h2 class="section-head__title">Готови ли сте да започнем?</h2>
+                    <p class="contact__desc">
+                        Попълнете формата или се свържете директно с нас. Ще отговорим 
+                        в рамките на 24 часа за безплатна консултация и оглед на обекта.
+                    </p>
+                    <div class="contact__cards">
+                        <a href="tel:+359884757685" class="contact__card">
+                            <div class="contact__card-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                            </div>
+                            <div>
+                                <small>Телефон</small>
+                                <strong>+359 884 757 685</strong>
+                            </div>
+                        </a>
+                        <a href="mailto:mladenov@fiskenterprise.eu" class="contact__card">
+                            <div class="contact__card-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                            </div>
+                            <div>
+                                <small>Имейл</small>
+                                <strong>mladenov@fiskenterprise.eu</strong>
+                            </div>
+                        </a>
+                        <a href="https://www.fiskenterprise.eu" class="contact__card">
+                            <div class="contact__card-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+                            </div>
+                            <div>
+                                <small>Уебсайт</small>
+                                <strong>www.fiskenterprise.eu</strong>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="contact__person">
+                        <div class="contact__person-info">
+                            <strong>Деян Младенов</strong>
+                            <span>Управител</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact__form" id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="cName">Име *</label>
+                            <input type="text" id="cName" required placeholder="Вашето име">
+                        </div>
+                        <div class="form-field">
+                            <label for="cPhone">Телефон *</label>
+                            <input type="tel" id="cPhone" required placeholder="0884 00 00 00">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="cEmail">Имейл</label>
+                            <input type="email" id="cEmail" placeholder="ivan@example.bg">
+                        </div>
+                        <div class="form-field">
+                            <label for="cService">Вид услуга *</label>
+                            <select id="cService" required>
+                                <option value="">Изберете...</option>
+                                <option>Строителство "до ключ"</option>
+                                <option>Управление на проекти</option>
+                                <option>Консултантска дейност</option>
+                                <option>Ремонт на покриви</option>
+                                <option>Хидроизолация</option>
+                                <option>Монтаж на настилки</option>
+                                <option>Ел. услуги</option>
+                                <option>ВиК услуги</option>
+                                <option>Шпакловка и боядисване</option>
+                                <option>Саниране</option>
+                                <option>Озеленяване</option>
+                                <option>Друго</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="cMessage">Описание на проекта</label>
+                        <textarea id="cMessage" rows="4" placeholder="Кратко описание на това, което искате да се направи..."></textarea>
+                    </div>
+                    <label class="form-consent">
+                        <input type="checkbox" required>
+                        <span>Съгласен съм с обработката на личните ми данни съгласно Политиката за поверителност (GDPR).</span>
+                    </label>
+                    <button type="submit" class="btn btn--primary btn--block btn--large">
+                        <span>Изпратете запитване</span>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+                    </button>
+                    <p class="form-success" id="formSuccess">
+                        Благодарим! Запитването ви е прието. Ще се свържем с вас в рамките на 24 часа.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__col footer__col--brand">
+                    <img src="assets/images/fisk-logo-light.png" alt="FISK ENTERPRISE" class="footer__logo">
+                    <p class="footer__about">
+                        Вашият партньор в строителството. Цялостно строителство, довършителни работи 
+                        и управление на проекти с млад и амбициозен екип от високо квалифициран персонал.
+                    </p>
+                </div>
+                <div class="footer__col">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="#services">Строителство "до ключ"</a></li>
+                        <li><a href="#services">Управление на проекти</a></li>
+                        <li><a href="#services">Консултантска дейност</a></li>
+                        <li><a href="#services">Ремонт на покриви</a></li>
+                        <li><a href="#services">Хидроизолация</a></li>
+                        <li><a href="#services">Ел. и ВиК услуги</a></li>
+                        <li><a href="#services">Озеленяване</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Компанията</h4>
+                    <ul>
+                        <li><a href="#hero">Начало</a></li>
+                        <li><a href="#about">За нас</a></li>
+                        <li><a href="#services">Услуги</a></li>
+                        <li><a href="#projects">Проекти</a></li>
+                        <li><a href="#contact">Контакти</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Контакти</h4>
+                    <ul class="footer__contacts">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                            <a href="tel:+359884757685">+359 884 757 685</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                            <a href="mailto:mladenov@fiskenterprise.eu">mladenov@fiskenterprise.eu</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+                            <a href="https://www.fiskenterprise.eu">www.fiskenterprise.eu</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            <span>Деян Младенов · Управител</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container footer__bottom-inner">
+                <p>&copy; 2025 FISK ENTERPRISE ООД · Всички права запазени</p>
+                <div class="footer__credit">
+                    <span>Изготвил:</span>
+                    <a href="https://martindimitrov404.github.io/AGN/" target="_blank" rel="noopener noreferrer">
+                        Мартин Генадиев Димитров
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating CTA -->
+    <div class="floating-cta">
+        <a href="tel:+359884757685" class="floating-cta__call" aria-label="Обадете се">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        </a>
+        <a href="#contact" class="floating-cta__quote">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.9959.9959 0 00-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+            <span>Оферта</span>
+        </a>
+    </div>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" aria-label="Нагоре">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/gallery.js"></script>
+</body>
+</html>
