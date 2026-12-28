@@ -7,6 +7,12 @@
     'use strict';
 
     const projects = [
+        { title: 'Завършена къща до ключ', category: 'construction', categoryLabel: 'Строителство', desc: 'Модерна еднофамилна къща с завършена фасада, двор и озеленяване.', img: '/api/img?f=fisk-hero.webp' },
+        { title: 'Фасада с дървена тераса', category: 'facade', categoryLabel: 'Фасади', desc: 'Завършена фасада с големи стъкла и дървена тераса.', img: '/api/img?f=fisk-facade.webp' },
+        { title: 'Луксозна завършена баня', category: 'bathroom', categoryLabel: 'Бани', desc: 'Мраморна баня с душ кабина и LED огледало.', img: '/api/img?f=fisk-bathroom.webp' },
+        { title: 'Модерна кухня', category: 'interior', categoryLabel: 'Интериор', desc: 'Завършена кухня с остров и паркет рибена кост.', img: '/api/img?f=fisk-kitchen.webp' },
+        { title: 'Светла дневна', category: 'interior', categoryLabel: 'Интериор', desc: 'Завършен интериор с паркет и големи прозорци.', img: '/api/img?f=fisk-living.webp' },
+        { title: 'Уютна спалня', category: 'interior', categoryLabel: 'Интериор', desc: 'Завършена спалня с топло осветление.', img: '/api/img?f=fisk-bedroom.webp' },
         // FACADES
         {
             title: 'Модерна жилищна сграда',
@@ -234,7 +240,7 @@
             card.innerHTML = `
                 <div class="project-card__image">
                     <span class="project-card__category">${project.categoryLabel}</span>
-                    <img src="assets/images/projects/${project.img}" alt="${project.title}" loading="lazy">
+                    <img src="${project.img.startsWith('/') ? project.img : 'assets/images/projects/' + project.img}" alt="${project.title}" loading="lazy">
                 </div>
                 <div class="project-card__body">
                     <h3 class="project-card__title">${project.title}</h3>
