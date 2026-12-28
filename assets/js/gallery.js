@@ -8,7 +8,6 @@
 
     const projects = [
         { title: 'Завършен покрив', category: 'construction', categoryLabel: 'Строителство', desc: 'Нов покрив с керемиди, завършен до детайл.', img: '/api/img?v=2&f=fisk-roof.webp' },
-        { title: 'Озеленен двор', category: 'outdoor', categoryLabel: 'Озеленяване', desc: 'Завършен двор с алея, трева и ограда.', img: '/api/img?v=2&f=fisk-yard.webp' },
         { title: 'Паркет рибена кост', category: 'interior', categoryLabel: 'Интериор', desc: 'Завършена подова настилка след ремонт.', img: '/api/img?v=2&f=fisk-floor.webp' },
         { title: 'Къща с ограда и портал', category: 'construction', categoryLabel: 'Строителство', desc: 'Завършена къща, готова за нанасяне.', img: '/api/img?v=2&f=fisk-house2.webp' },
         { title: 'Завършена къща до ключ', category: 'construction', categoryLabel: 'Строителство', desc: 'Модерна еднофамилна къща с завършена фасада, двор и озеленяване.', img: '/api/img?v=2&f=fisk-hero.webp' },
@@ -28,13 +27,6 @@
             img: 'interior-01.jpg'
         },
         {
-            title: 'Кухня с остров и паркет',
-            category: 'interior',
-            categoryLabel: 'Интериор',
-            desc: 'Модерна кухня с остров и паркет „рибена кост“.',
-            img: 'interior-02.jpg'
-        },
-        {
             title: 'Светла дневна след ремонт',
             category: 'interior',
             categoryLabel: 'Интериор',
@@ -47,13 +39,6 @@
             categoryLabel: 'Интериор',
             desc: 'Кухня с остров, барплот и вградена винарна.',
             img: 'interior-04.jpg'
-        },
-        {
-            title: 'Хол с ъглов диван',
-            category: 'interior',
-            categoryLabel: 'Интериор',
-            desc: 'Завършен хол с диван, скрито осветление и големи прозорци.',
-            img: 'interior-05.jpg'
         },
         {
             title: 'Дневна с трапезария',
