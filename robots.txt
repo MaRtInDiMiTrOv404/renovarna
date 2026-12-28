@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Allow: /api/img
+Disallow: /api/
+
+Sitemap: https://fisk-enterprise.pages.dev/sitemap.xml
