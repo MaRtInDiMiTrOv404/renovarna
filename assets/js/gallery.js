@@ -7,6 +7,10 @@
     'use strict';
 
     const projects = [
+        { title: 'Завършен покрив', category: 'construction', categoryLabel: 'Строителство', desc: 'Нов покрив с керемиди, завършен до детайл.', img: '/api/img?v=2&f=fisk-roof.webp' },
+        { title: 'Озеленен двор', category: 'outdoor', categoryLabel: 'Озеленяване', desc: 'Завършен двор с алея, трева и ограда.', img: '/api/img?v=2&f=fisk-yard.webp' },
+        { title: 'Паркет рибена кост', category: 'interior', categoryLabel: 'Интериор', desc: 'Завършена подова настилка след ремонт.', img: '/api/img?v=2&f=fisk-floor.webp' },
+        { title: 'Къща с ограда и портал', category: 'construction', categoryLabel: 'Строителство', desc: 'Завършена къща, готова за нанасяне.', img: '/api/img?v=2&f=fisk-house2.webp' },
         { title: 'Завършена къща до ключ', category: 'construction', categoryLabel: 'Строителство', desc: 'Модерна еднофамилна къща с завършена фасада, двор и озеленяване.', img: '/api/img?v=2&f=fisk-hero.webp' },
         { title: 'Фасада с дървена тераса', category: 'facade', categoryLabel: 'Фасади', desc: 'Завършена фасада с големи стъкла и дървена тераса.', img: '/api/img?v=2&f=fisk-facade.webp' },
         { title: 'Луксозна завършена баня', category: 'bathroom', categoryLabel: 'Бани', desc: 'Мраморна баня с душ кабина и LED огледало.', img: '/api/img?v=2&f=fisk-bathroom.webp' },
@@ -14,34 +18,6 @@
         { title: 'Светла дневна', category: 'interior', categoryLabel: 'Интериор', desc: 'Завършен интериор с паркет и големи прозорци.', img: '/api/img?v=2&f=fisk-living.webp' },
         { title: 'Уютна спалня', category: 'interior', categoryLabel: 'Интериор', desc: 'Завършена спалня с топло осветление.', img: '/api/img?v=2&f=fisk-bedroom.webp' },
         // FACADES
-        {
-            title: 'Модерна жилищна сграда',
-            category: 'facade',
-            categoryLabel: 'Фасади',
-            desc: 'Цялостно строителство на двуетажна жилищна сграда с бяла фасада и големи прозорци.',
-            img: 'facade-01.jpg'
-        },
-        {
-            title: 'Външна тераса и веранда',
-            category: 'facade',
-            categoryLabel: 'Фасади',
-            desc: 'Изграждане на външна тераса с дървена настилка и стъклени парапети.',
-            img: 'facade-02.jpg'
-        },
-        {
-            title: 'Завършена къща с двор',
-            category: 'facade',
-            categoryLabel: 'Фасади',
-            desc: 'Завършен екстериор на двуетажна къща с озеленен двор и пътеки.',
-            img: 'facade-03.jpg'
-        },
-        {
-            title: 'Сграда в процес на строеж',
-            category: 'facade',
-            categoryLabel: 'Фасади',
-            desc: 'Строителен обект с метална носеща конструкция и монтаж на фасадни профили.',
-            img: 'facade-04.jpg'
-        },
         {
             title: 'Триетажна жилищна сграда',
             category: 'facade',
@@ -110,13 +86,6 @@
             img: 'bathroom-01.jpg'
         },
         {
-            title: 'Баня с душ кабина',
-            category: 'bathroom',
-            categoryLabel: 'Бани',
-            desc: 'Завършена баня с мраморни плочки, душ кабина и вградено осветление.',
-            img: 'bathroom-02.jpg'
-        },
-        {
             title: 'Тоалетна с акцент',
             category: 'bathroom',
             categoryLabel: 'Бани',
@@ -146,85 +115,8 @@
         },
 
         // CONSTRUCTION
-        {
-            title: 'Строителна площадка',
-            category: 'construction',
-            categoryLabel: 'Строителство',
-            desc: 'Метален скелет на сграда и бетонирани пътеки в активен строителен обект.',
-            img: 'construction-01.jpg'
-        },
-        {
-            title: 'Армиран бетонен под',
-            category: 'construction',
-            categoryLabel: 'Строителство',
-            desc: 'Подготовка на армиран бетонен под с метална арматурна мрежа.',
-            img: 'construction-02.jpg'
-        },
-        {
-            title: 'Дървена покривна конструкция',
-            category: 'construction',
-            categoryLabel: 'Строителство',
-            desc: 'Монтаж на дървена покривна конструкция (гредоред) върху бетонна плоча.',
-            img: 'construction-03.jpg'
-        },
-        {
-            title: 'Хидроизолация на покрив',
-            category: 'construction',
-            categoryLabel: 'Строителство',
-            desc: 'Положена хидроизолация и армировъчна мрежа на покривна плоча.',
-            img: 'construction-04.jpg'
-        },
-        {
-            title: 'Фундамент с арматура',
-            category: 'construction',
-            categoryLabel: 'Строителство',
-            desc: 'Изкоп с армировка и кофраж, подготвен за бетониране на фундамент.',
-            img: 'construction-05.jpg'
-        },
-        {
-            title: 'Монтаж на гипсокартон',
-            category: 'construction',
-            categoryLabel: 'Строителство',
-            desc: 'Довършителни работи – монтаж на гипсокартонени конструкции по тавана.',
-            img: 'construction-06.jpg'
-        },
 
         // OUTDOOR / FLOORING
-        {
-            title: 'Дървена тераса',
-            category: 'outdoor',
-            categoryLabel: 'Озеленяване',
-            desc: 'Открита веранда с дървена/композитна настилка и гледка към двора.',
-            img: 'outdoor-01.jpg'
-        },
-        {
-            title: 'Външна настилка',
-            category: 'outdoor',
-            categoryLabel: 'Озеленяване',
-            desc: 'Монтаж на гранитогрес на външна тераса с подготвена основа.',
-            img: 'outdoor-02.jpg'
-        },
-        {
-            title: 'Каменна настилка и стълби',
-            category: 'outdoor',
-            categoryLabel: 'Озеленяване',
-            desc: 'Външен изглед с каменна настилка, стълби и озеленяване.',
-            img: 'outdoor-03.jpg'
-        },
-        {
-            title: 'Модерен вход и антре',
-            category: 'outdoor',
-            categoryLabel: 'Озеленяване',
-            desc: 'Завършен вход с зелена стена, бял гардероб, огледало и ламинат.',
-            img: 'outdoor-04.jpg'
-        },
-        {
-            title: 'Градина и озеленяване',
-            category: 'outdoor',
-            categoryLabel: 'Озеленяване',
-            desc: 'Облагородяване на двор с градински растения и пътеки.',
-            img: 'outdoor-05.jpg'
-        }
     ];
 
     function renderProjects(filter) {
