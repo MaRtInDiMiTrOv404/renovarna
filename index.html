@@ -161,8 +161,20 @@
         <div class="container">
             <div class="about__wrap">
                 <div class="about__images">
-                    <img src="/api/img?v=2&f=fisk-living.webp" alt="Строителна площадка FISK ENTERPRISE" class="about__img about__img--main">
-                    <img src="/api/img?v=2&f=fisk-facade.webp" alt="Завършена фасада FISK ENTERPRISE" class="about__img about__img--small">
+                    <div class="ba-slider" data-ba>
+                        <img class="ba-after" src="/api/img?v=2&f=fisk-living.webp" alt="Интериор след ремонт — FISK ENTERPRISE">
+                        <div class="ba-before-wrap"><img class="ba-before" src="/api/img?v=2&f=fisk-living-before.webp" alt="Интериор преди ремонт"></div>
+                        <span class="ba-label ba-label--before">Преди</span><span class="ba-label ba-label--after">След</span>
+                        <div class="ba-handle"><span>⇔</span></div>
+                        <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Плъзгач преди и след — интериор">
+                    </div>
+                    <div class="ba-slider ba-slider--small" data-ba>
+                        <img class="ba-after" src="/api/img?v=2&f=fisk-facade.webp" alt="Фасада след ремонт — FISK ENTERPRISE">
+                        <div class="ba-before-wrap"><img class="ba-before" src="/api/img?v=2&f=fisk-facade-before.webp" alt="Фасада преди ремонт"></div>
+                        <span class="ba-label ba-label--before">Преди</span><span class="ba-label ba-label--after">След</span>
+                        <div class="ba-handle"><span>⇔</span></div>
+                        <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Плъзгач преди и след — фасада">
+                    </div>
                 </div>
                 <div class="about__content">
                     <span class="section-head__tag">За нас</span>
@@ -629,5 +641,24 @@
 
     <script src="assets/js/main.js"></script>
     <script src="assets/js/gallery.js"></script>
+<style>
+.ba-slider{position:relative;overflow:hidden;border-radius:18px;aspect-ratio:6/5;box-shadow:0 20px 50px rgba(0,0,0,.25);--pos:50%}
+.ba-slider--small{margin-top:1rem}
+.ba-slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ba-before-wrap{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;background:#fff;transform:translateX(-50%);pointer-events:none;box-shadow:0 0 12px rgba(0,0,0,.5)}
+.ba-handle span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:#111;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.35)}
+.ba-label{position:absolute;top:12px;background:rgba(0,0,0,.55);color:#fff;padding:4px 12px;border-radius:999px;font-size:.8rem;font-weight:700;pointer-events:none}
+.ba-label--before{left:12px}.ba-label--after{right:12px}
+.ba-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+</style>
+<script>
+document.querySelectorAll('[data-ba]').forEach(function(box){
+  var range=box.querySelector('.ba-range');
+  function set(v){box.style.setProperty('--pos',v+'%');}
+  range.addEventListener('input',function(){set(range.value);});
+  set(50);
+});
+</script>
 </body>
 </html>
