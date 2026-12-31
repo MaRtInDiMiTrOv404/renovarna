@@ -1,39 +1,19 @@
-# FISK ENTERPRISE - Website
+# FISK Enterprise — фирмен сайт / construction company website
 
-Вашият партньор в строителството. Цялостно строителство, довършителни работи и управление на проекти.
+**▶ Live: https://fisk-enterprise.pages.dev**
 
-## Структура
-```
-fisk/
-├── index.html
-└── assets/
-    ├── css/
-    │   ├── style.css          # Mobile-first base styles
-    │   ├── responsive.css     # Desktop overrides
-    │   └── animations.css     # Subtle animations
-    ├── js/
-    │   ├── main.js            # Menu, scroll, counters, form
-    │   └── gallery.js         # Project gallery with filters
-    └── images/
-        ├── fisk-logo-light.png  # Logo for light backgrounds
-        ├── fisk-logo-dark.png   # Logo for dark backgrounds (transparent)
-        └── projects/            # 30+ real project photos
-```
+Фирмен сайт за строителна фирма във Варна (строителство и ремонти), на живо на Cloudflare Pages.
 
-## Features
-- Mobile-first responsive design (390px → 1440px+)
-- Mobile drawer menu (slides from left)
-- 12 services from FISK PDF brochure
-- 3 main pillars: Project Management, Construction, Consulting
-- Project gallery with category filters (Facades, Interior, Bathrooms, Construction, Outdoor)
-- Contact form with validation
-- Floating call/quote CTA on mobile
-- Back-to-top button
-- Smooth scroll, scroll reveal animations
-- Real project photos from company archive
+## Какво включва
+- Mobile-first responsive дизайн, мобилно меню, плаващ бутон за обаждане/запитване
+- 9 услуги, галерия от 16 снимки на завършени обекти с филтри и съответстващи описания
+- Плъзгачи „Преди / След“ за интериор и екстериор
+- Контактна форма с валидация
+- SEO: title/meta, canonical, Open Graph, GeneralContractor JSON-LD schema, sitemap.xml, robots.txt
+- Снимките се сервират през Cloudflare Pages Function (`functions/api/img.js`)
 
-## Contact
-- Деян Младенов (Управител)
-- +359 884 757 685
-- mladenov@fiskenterprise.eu
-- www.fiskenterprise.eu
+## Технологии
+HTML · CSS · Vanilla JavaScript · Cloudflare Pages + Pages Functions
+
+## Пускане локално
+Статичен сайт без build стъпка: `python3 -m http.server` в папката и отвори http://localhost:8000
